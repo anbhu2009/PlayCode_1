@@ -9,6 +9,7 @@ const { chromium } = require('playwright');
     name: 'Search for Products, Brands and More'
   });
   await searchBox.fill('iPhone');
+  
   await searchBox.press('Enter');
 
   const data = await page.locator('.KzDlHZ, .wjcEIp').first().innerText();
